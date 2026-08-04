@@ -100,18 +100,7 @@ webpackCfg.module = {
                   'transform-react-inline-elements',
                 ]
               : [
-                  [
-                    'react-transform',
-                    {
-                      transforms: [
-                        {
-                          transform: 'react-transform-hmr',
-                          imports: ['react'],
-                          locals: ['module'],
-                        },
-                      ],
-                    },
-                  ],
+                  'react-hot-loader/babel',
                 ],
           },
         },
